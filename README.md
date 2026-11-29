@@ -112,6 +112,7 @@
 | [0001 - TwoSum](Topics/Array/TwoSum) | Easy |
 | [0167 - TwoSumIIInputArrayIsSorted](Topics/Array/TwoSumIIInputArrayIsSorted) | Medium |
 | [0079 - WordSearch](Topics/Array/WordSearch) | Medium |
+| [0542 - 01Matrix](Topics/Array/01Matrix) | Medium |
 
 ## Arrays
 | Problem | Difficulty |
