@@ -3,7 +3,7 @@
   <br/><br/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="80" alt="LeetCode Logo"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Problems%20Solved-189-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-190-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 </div>
 <br/>
@@ -59,6 +59,7 @@
 | [0011 - ContainerWithMostWater](Topics/Array/ContainerWithMostWater) | Medium |
 | [2610 - ConvertanArrayIntoa2DArrayWithConditions](Topics/Array/ConvertanArrayIntoa2DArrayWithConditions) | Medium |
 | [1313 - DecompressRunLengthEncodedList](Topics/Array/DecompressRunLengthEncodedList) | Easy |
+| [0740 - DeleteandEarn](Topics/Array/DeleteandEarn) | Medium |
 | [0622 - DesignCircularQueue](Topics/Array/DesignCircularQueue) | Medium |
 | [3264 - FinalArrayStateAfterKMultiplicationOperationsI](Topics/Array/FinalArrayStateAfterKMultiplicationOperationsI) | Easy |
 | [3285 - FindIndicesofStableMountains](Topics/Array/FindIndicesofStableMountains) | Easy |
@@ -113,7 +114,6 @@
 | [0001 - TwoSum](Topics/Array/TwoSum) | Easy |
 | [0167 - TwoSumIIInputArrayIsSorted](Topics/Array/TwoSumIIInputArrayIsSorted) | Medium |
 | [0079 - WordSearch](Topics/Array/WordSearch) | Medium |
-| [0740 - DeleteandEarn](Topics/Array/DeleteandEarn) | Medium |
 
 ## Arrays
 | Problem | Difficulty |
