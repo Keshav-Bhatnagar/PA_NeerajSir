@@ -295,6 +295,7 @@
 | [1221 - SplitaStringinBalancedStrings](Topics/String/SplitaStringinBalancedStrings) | Easy |
 | [1415 - ThekthLexicographicalStringofAllHappyStringsofLengthn](Topics/String/ThekthLexicographicalStringofAllHappyStringsofLengthn) | Medium |
 | [0678 - ValidParenthesisString](Topics/String/ValidParenthesisString) | Medium |
+| [1844 - ReplaceAllDigitswithCharacters](Topics/String/ReplaceAllDigitswithCharacters) | Easy |
 
 ## Tree
 | Problem | Difficulty |
