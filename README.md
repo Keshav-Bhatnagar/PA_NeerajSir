@@ -117,6 +117,7 @@
 | [0001 - TwoSum](Topics/Array/TwoSum) | Easy |
 | [0167 - TwoSumIIInputArrayIsSorted](Topics/Array/TwoSumIIInputArrayIsSorted) | Medium |
 | [0079 - WordSearch](Topics/Array/WordSearch) | Medium |
+| [1049 - LastStoneWeightII](Topics/Array/LastStoneWeightII) | Medium |
 
 ## Arrays
 | Problem | Difficulty |
