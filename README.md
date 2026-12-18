@@ -142,6 +142,7 @@
 | ------- | ---------- |
 | [Backtracking](Topics/Backtracking/Backtracking) | Medium |
 | [BinaryWatch](Topics/Backtracking/BinaryWatch) | Medium |
+| [0052 - NQueensII](Topics/Backtracking/NQueensII) | Hard |
 
 ## BinarySearch
 | Problem | Difficulty |
