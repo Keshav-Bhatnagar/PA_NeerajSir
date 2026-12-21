@@ -3,7 +3,7 @@
   <br/><br/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="80" alt="LeetCode Logo"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Problems%20Solved-199-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-200-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 </div>
 <br/>
@@ -319,9 +319,9 @@
 | [MaxLengthSUm](Topics/Tree/MaxLengthSUm) | Medium |
 | [0938 - RangeSumofBST](Topics/Tree/RangeSumofBST) | Easy |
 | [2415 - ReverseOddLevelsofBinaryTree](Topics/Tree/ReverseOddLevelsofBinaryTree) | Medium |
+| [0129 - SumRoottoLeafNumbers](Topics/Tree/SumRoottoLeafNumbers) | Medium |
 | [1315 - SumofNodeswithEvenValuedGrandparent](Topics/Tree/SumofNodeswithEvenValuedGrandparent) | Medium |
 | [ZigZagTransversal](Topics/Tree/ZigZagTransversal) | Medium |
-| [0129 - SumRoottoLeafNumbers](Topics/Tree/SumRoottoLeafNumbers) | Medium |
 
 ## TwoPointers
 | Problem | Difficulty |
