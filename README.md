@@ -330,3 +330,10 @@
 | [3302 - FindTheLexicographicallySmallestValidSequence](Topics/Uncategorized/FindTheLexicographicallySmallestValidSequence) | Medium |
 | [1456 - MaximumNumberOfVowelsInASubstringOfGivenLength](Topics/Uncategorized/MaximumNumberOfVowelsInASubstringOfGivenLength) | Medium |
 | [4078 - ThreeFibonacciSum](Topics/Uncategorized/ThreeFibonacciSum) | Easy |
+
+## Divide and Conquer
+
+| Problem | Difficulty |
+| :--- | :--- |
+| [1382 - BalanceaBinarySearchTree](Topics/DivideandConquer/BalanceaBinarySearchTree) | Medium |
+
