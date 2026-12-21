@@ -3,7 +3,7 @@
   <br/><br/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="80" alt="LeetCode Logo"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Problems%20Solved-197-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-198-blue?style=for-the-badge&logo=leetcode" alt="Problems Solved">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 </div>
 <br/>
@@ -316,6 +316,7 @@
 | Problem | Difficulty |
 | ------- | ---------- |
 | [CountPairsWhoseSumisLessthanTarget](Topics/TwoPointers/CountPairsWhoseSumisLessthanTarget) | Easy |
+| [3884 - FirstMatchingCharacterFromBothEnds](Topics/TwoPointers/FirstMatchingCharacterFromBothEnds) | Easy |
 | [0005 - LongestPalindromicSubstring](Topics/TwoPointers/LongestPalindromicSubstring) | Medium |
 | [MergeSortedArray](Topics/TwoPointers/MergeSortedArray) | Medium |
 | [PartitionArrayAccordingtoGivenPivot](Topics/TwoPointers/PartitionArrayAccordingtoGivenPivot) | Medium |
@@ -329,10 +330,3 @@
 | [3302 - FindTheLexicographicallySmallestValidSequence](Topics/Uncategorized/FindTheLexicographicallySmallestValidSequence) | Medium |
 | [1456 - MaximumNumberOfVowelsInASubstringOfGivenLength](Topics/Uncategorized/MaximumNumberOfVowelsInASubstringOfGivenLength) | Medium |
 | [4078 - ThreeFibonacciSum](Topics/Uncategorized/ThreeFibonacciSum) | Easy |
-
-## Two Pointers
-
-| Problem | Difficulty |
-| :--- | :--- |
-| [3884 - FirstMatchingCharacterFromBothEnds](Topics/TwoPointers/FirstMatchingCharacterFromBothEnds) | Easy |
-
